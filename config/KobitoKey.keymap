@@ -52,7 +52,7 @@
 &kp Q      &kp W     &kp E        &kp R      &kp T      &kp Y      &kp U          &kp I        &kp O      &kp P
 &kp A      &kp S     &kp D        &kp F      &kp G      &kp H      &kp J          &kp K        &kp L      &kp SEMI
 &kp Z      &kp X     &kp C        &kp V      &kp B      &kp N      &kp M          &kp COMMA    &kp DOT    &kp SLASH
-&kp LSHFT  &kp LALT  &lt_tog 1 2  &mkp LCLK  &mkp RCLK  &kp SPACE  &kp BACKSPACE  &lt_tog 3 4  &kp RSHFT  &mt LALT SLASH
+&kp LSHFT  &kp LALT  &lt_tog 1 2  &mkp LCLK  &mkp RCLK  &kp SPACE  &kp BACKSPACE  &lt_tog 3 4  &kp RSHFT  &kp RIGHT_SHIFT
             >;
         };
 
@@ -75,7 +75,7 @@
             >;
         };
 
-        layer1 {
+        layer3 {
             label = "NUMBER";
             bindings = <
 &kp N0     &kp N1  &kp N2  &kp N3  &trans  &kp MINUS  &trans     &kp UP    &trans     &trans
