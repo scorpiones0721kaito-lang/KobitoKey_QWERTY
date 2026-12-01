@@ -42,6 +42,16 @@
             tapping-term-ms = <200>;
             flavor = "tap-preferred";
         };
+
+        lt_clk: lt_clk {
+            compatible = "zmk,behavior-hold-tap";
+            label = "LT_CLK";
+            bindings = <&mo>, <&mkp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            flavor = "tap-preferred";
+        };
     };
 
     keymap {
@@ -49,16 +59,16 @@
 
         default_layer {
             bindings = <
-&kp Q      &kp W     &kp E        &kp R      &kp T      &kp Y      &kp U          &kp I        &kp O      &kp P
-&kp A      &kp S     &kp D        &kp F      &kp G      &kp H      &kp J          &kp K        &kp L      &kp SEMI
-&kp Z      &kp X     &kp C        &kp V      &kp B      &kp N      &kp M          &kp COMMA    &kp DOT    &kp SLASH
-&kp LSHFT  &kp LALT  &lt_tog 1 2  &mkp LCLK  &mkp RCLK  &kp SPACE  &kp BACKSPACE  &lt_tog 3 4  &kp RSHFT  &kp RIGHT_SHIFT
+&kp Q      &kp W     &kp E        &kp R      &kp T           &kp Y      &kp U          &kp I        &kp O      &kp P
+&kp A      &kp S     &kp D        &kp F      &kp G           &kp H      &kp J          &kp K        &kp L      &kp SEMI
+&kp Z      &kp X     &kp C        &kp V      &kp B           &kp N      &kp M          &kp COMMA    &kp DOT    &kp SLASH
+&kp LSHFT  &kp LALT  &lt_tog 1 2  &mkp LCLK  &lt_clk 3 RCLK  &kp SPACE  &kp BACKSPACE  &lt_tog 3 4  &kp RSHFT  &kp RIGHT_SHIFT
             >;
         };
 
         layer1 {
             bindings = <
-&kp ESC    &kp F2     &trans     &trans     &trans  &trans            &trans             &trans  &trans  &trans
+&kp ESC    &kp F2     &trans     &trans     &trans  &mkp MCLK         &trans             &trans  &trans  &trans
 &kp LC(A)  &kp LC(S)  &trans     &kp LC(F)  &trans  &kp MINUS         &kp EQUAL          &trans  &trans  &trans
 &kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &trans  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans  &trans  &trans
 &trans     &trans     &trans     &trans     &trans  &kp TAB           &kp ENTER          &trans  &trans  &trans
@@ -81,7 +91,7 @@
 &kp N0     &kp N1  &kp N2  &kp N3  &trans  &kp MINUS  &trans     &kp UP    &trans     &trans
 &kp EQUAL  &kp N4  &kp N5  &kp N6  &trans  &kp PLUS   &kp LEFT   &kp DOWN  &kp RIGHT  &trans
 &trans     &kp N7  &kp N8  &kp N9  &trans  &kp ASTRK  &kp SLASH  &kp LBKT  &kp RBKT   &trans
-&trans     &trans  &trans  &trans  &trans  &kp TAB    &kp ENTER  &trans    &trans     &trans
+&trans     &trans  &trans  &trans  &trans  &mkp MB4   &mkp MB5   &trans    &trans     &trans
             >;
         };
 
