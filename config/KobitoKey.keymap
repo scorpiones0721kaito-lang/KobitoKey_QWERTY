@@ -68,20 +68,20 @@
 
         layer1 {
             bindings = <
-&kp ESC    &kp F2     &trans     &trans     &trans  &mkp MCLK         &trans             &trans    &kp UP_ARROW  &trans
-&kp LC(A)  &kp LC(S)  &trans     &kp LC(F)  &trans  &kp MINUS         &kp EQUAL          &kp LEFT  &kp DOWN      &kp RIGHT
-&kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &trans  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans    &trans        &trans
-&trans     &trans     &trans     &trans     &trans  &kp TAB           &kp ENTER          &trans    &trans        &trans
+&kp ESC           &kp F2     &trans     &kp LG(R)  &trans         &mkp MCLK         &kp EQUAL          &kp UP_ARROW    &trans     &trans
+&kp LC(A)         &kp LC(S)  &trans     &kp LC(F)  &trans         &kp MINUS         &kp LEFT           &kp DOWN_ARROW  &kp RIGHT  &trans
+&kp LC(Z)         &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LG(SLASH)  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans          &trans     &trans
+&kp INT_MUHENKAN  &trans     &trans     &trans     &trans         &kp TAB           &kp ENTER          &trans          &trans     &trans
             >;
         };
 
         layer2 {
             label = "FUNCTION";
             bindings = <
-&kp GRAVE  &trans  &trans  &trans  &trans  &trans   &trans  &trans  &trans  &trans
-&trans     &trans  &trans  &trans  &trans  &trans   &trans  &trans  &trans  &trans
-&trans     &trans  &trans  &trans  &trans  &trans   &trans  &trans  &trans  &trans
-&kp LGUI   &trans  &trans  &trans  &trans  &kp DEL  &trans  &trans  &trans  &trans
+&kp GRAVE  &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
+&trans     &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
+&kp LGUI   &trans  &trans  &trans  &trans  &mkp MB3  &mkp MB4  &mkp MB5  &trans  &trans
             >;
         };
 
