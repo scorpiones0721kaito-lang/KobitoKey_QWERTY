@@ -59,19 +59,19 @@
 
         default_layer {
             bindings = <
-&kp Q      &kp W     &kp E        &kp R      &kp T           &kp Y      &kp U          &kp I        &kp O      &kp P
-&kp A      &kp S     &kp D        &kp F      &kp G           &kp H      &kp J          &kp K        &kp L      &kp SEMI
-&kp Z      &kp X     &kp C        &kp V      &kp B           &kp N      &kp M          &kp COMMA    &kp DOT    &kp SLASH
-&kp LSHFT  &kp LALT  &lt_tog 1 2  &mkp LCLK  &lt_clk 3 RCLK  &kp SPACE  &kp BACKSPACE  &lt_tog 3 4  &kp RSHFT  &kp RIGHT_SHIFT
+&kp Q             &kp W     &kp E        &kp R      &kp T           &kp Y      &kp U          &kp I        &kp O      &kp P
+&kp A             &kp S     &kp D        &kp F      &kp G           &kp H      &kp J          &kp K        &kp L      &kp SEMI
+&kp Z             &kp X     &kp C        &kp V      &kp B           &kp N      &kp M          &kp COMMA    &kp DOT    &kp SLASH
+&kp LEFT_CONTROL  &kp LALT  &lt_tog 1 2  &mkp LCLK  &lt_clk 3 RCLK  &kp SPACE  &kp BACKSPACE  &lt_tog 3 4  &kp RSHFT  &kp RIGHT_SHIFT
             >;
         };
 
         layer1 {
             bindings = <
-&kp ESC           &kp F2     &trans     &kp LG(R)  &trans         &mkp MCLK         &kp EQUAL          &kp UP_ARROW    &trans     &trans
-&kp LC(A)         &kp LC(S)  &trans     &kp LC(F)  &trans         &kp MINUS         &kp LEFT           &kp DOWN_ARROW  &kp RIGHT  &trans
-&kp LC(Z)         &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LG(SLASH)  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans          &trans     &trans
-&kp INT_MUHENKAN  &trans     &trans     &trans     &trans         &kp TAB           &kp ENTER          &trans          &trans     &trans
+&kp ESC           &kp F2               &trans     &kp LG(R)  &trans         &mkp MCLK         &kp EQUAL          &kp UP_ARROW    &trans     &trans
+&kp LC(A)         &kp LC(S)            &trans     &kp LC(F)  &trans         &kp MINUS         &kp LEFT           &kp DOWN_ARROW  &kp RIGHT  &trans
+&kp LC(Z)         &kp LC(X)            &kp LC(C)  &kp LC(V)  &kp LG(SLASH)  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans          &trans     &trans
+&kp LEFT_CONTROL  &kp INTERNATIONAL_5  &trans     &trans     &trans         &kp TAB           &kp ENTER          &trans          &trans     &trans
             >;
         };
 
