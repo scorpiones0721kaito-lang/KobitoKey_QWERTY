@@ -78,10 +78,10 @@
         layer2 {
             label = "FUNCTION";
             bindings = <
-&kp GRAVE  &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
-&trans     &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
-&trans     &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
-&kp LGUI   &trans  &trans  &trans  &trans  &mkp MB3  &mkp MB4  &mkp MB5  &trans  &trans
+&kp GRAVE  &trans         &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
+&trans     &kp LG(LS(S))  &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
+&trans     &trans         &trans  &trans  &trans  &trans    &trans    &trans    &trans  &trans
+&kp LGUI   &trans         &trans  &trans  &trans  &mkp MB3  &mkp MB4  &mkp MB5  &trans  &trans
             >;
         };
 
