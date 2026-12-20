@@ -71,17 +71,17 @@
 &kp ESC    &kp F2        &trans     &kp LG(R)  &trans         &mkp MCLK         &kp EQUAL          &kp UP_ARROW    &trans     &trans
 &kp LC(A)  &kp LC(S)     &trans     &kp LC(F)  &trans         &kp MINUS         &kp LEFT           &kp DOWN_ARROW  &kp RIGHT  &trans
 &kp LC(Z)  &kp LC(X)     &kp LC(C)  &kp LC(V)  &kp LG(SLASH)  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans          &trans     &trans
-&kp GRAVE  &kp LEFT_WIN  &trans     &trans     &trans         &kp TAB           &kp ENTER          &trans          &trans     &trans
+&kp GRAVE  &kp LEFT_WIN  &trans     &trans     &trans         &kp TAB           &kp ENTER          &trans          &trans     &kp LG(LS(S))
             >;
         };
 
         layer2 {
             label = "FUNCTION";
             bindings = <
-&kp GRAVE  &trans         &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans     &kp LG(LS(S))  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans     &trans         &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&kp LGUI   &trans         &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&kp F1   &kp F2   &kp F3  &kp F4  &kp F5   &trans  &trans  &trans  &trans  &trans
+&kp F6   &kp F7   &kp F8  &kp F9  &kp F10  &trans  &trans  &trans  &trans  &trans
+&kp F11  &kp F12  &trans  &trans  &trans   &trans  &trans  &trans  &trans  &trans
+&trans   &trans   &trans  &trans  &trans   &trans  &trans  &trans  &trans  &trans
             >;
         };
 
