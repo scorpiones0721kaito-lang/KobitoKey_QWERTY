@@ -68,7 +68,7 @@
 
         layer1 {
             bindings = <
-&kp ESC    &kp F2        &trans     &kp LG(R)  &trans         &mkp MCLK         &kp EQUAL          &kp UP_ARROW    &trans     &trans
+&kp ESC    &kp F2        &trans     &kp LG(R)  &trans         &mkp MCLK         &kp EQUAL          &kp UP_ARROW    &trans     &kp DEL
 &kp LC(A)  &kp LC(S)     &trans     &kp LC(F)  &trans         &kp MINUS         &kp LEFT           &kp DOWN_ARROW  &kp RIGHT  &trans
 &kp LC(Z)  &kp LC(X)     &kp LC(C)  &kp LC(V)  &kp LG(SLASH)  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &trans          &trans     &trans
 &kp GRAVE  &kp LEFT_WIN  &trans     &trans     &trans         &kp TAB           &kp ENTER          &trans          &trans     &kp LG(LS(S))
@@ -109,7 +109,7 @@
 &trans  &trans  &trans  &trans  &trans  &mkp LCLK  &mkp RCLK  &kp UP     &mkp MCLK  &trans
 &trans  &trans  &trans  &trans  &trans  &trans     &kp LEFT   &kp DOWN   &kp RIGHT  &mkp MB4
 &trans  &trans  &trans  &trans  &trans  &kp LC(C)  &kp LC(V)  &kp LC(X)  &trans     &mkp MB5
-&trans  &trans  &trans  &trans  &trans  &trans     &trans     &to 0      &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans     &trans     &to 0      &kp DEL    &trans
             >;
         };
     };
