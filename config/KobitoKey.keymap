@@ -4,7 +4,21 @@
 #include <dt-bindings/zmk/pointing.h>
 
 / {
-    combos { compatible = "zmk,combos"; };
+    combos {
+        compatible = "zmk,combos";
+
+        Esc {
+            bindings = <&kp ESCAPE>;
+            key-positions = <0 1>;
+            layers = <0>;
+        };
+
+        grave {
+            bindings = <&kp GRAVE>;
+            key-positions = <0 10>;
+            layers = <0>;
+        };
+    };
 
     behaviors {
         lt_tog: lt_tog {
@@ -52,7 +66,7 @@
 
         layer1 {
             bindings = <
-&kp ESC    &kp F2        &trans     &kp LG(R)  &trans         &mkp MCLK  &kp EQUAL        &kp UP_ARROW    &trans     &trans
+&kp ESC    &kp F2        &kp LG(E)  &kp LG(R)  &trans         &mkp MCLK  &kp EQUAL        &kp UP_ARROW    &trans     &trans
 &kp LC(A)  &kp LC(S)     &trans     &kp LC(F)  &trans         &kp MINUS  &kp LEFT         &kp DOWN_ARROW  &kp RIGHT  &trans
 &kp LC(Z)  &kp LC(X)     &kp LC(C)  &kp LC(V)  &kp LG(SLASH)  &kp RBKT   &kp NON_US_HASH  &kp LBKT        &kp COLON  &trans
 &trans     &kp LEFT_WIN  &trans     &trans     &trans         &kp TAB    &kp DEL          &trans          &trans     &kp LG(LS(S))
