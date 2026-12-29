@@ -43,10 +43,10 @@
 
         default_layer {
             bindings = <
-&kp Q           &kp W    &kp E       &kp R      &kp T      &kp Y      &kp U          &kp I        &kp O     &kp P
-&kp A           &kp S    &kp D       &kp F      &kp G      &kp H      &kp J          &kp K        &kp L     &kp SEMI
-&kp Z           &kp X    &kp C       &kp V      &kp B      &kp N      &kp M          &kp COMMA    &kp DOT   &kp SLASH
-&kp LEFT_SHIFT  &kp TAB  &mo_to 1 2  &kp LSHFT  &kp ENTER  &kp SPACE  &kp BACKSPACE  &lt_tog 3 4  &kp INT5  &kp RIGHT_SHIFT
+&kp Q      &kp W    &kp E       &kp R      &kp T      &kp Y      &kp U          &kp I        &kp O     &kp P
+&kp A      &kp S    &kp D       &kp F      &kp G      &kp H      &kp J          &kp K        &kp L     &kp SEMI
+&kp Z      &kp X    &kp C       &kp V      &kp B      &kp N      &kp M          &kp COMMA    &kp DOT   &kp SLASH
+&kp GRAVE  &kp TAB  &mo_to 1 2  &kp LSHFT  &kp ENTER  &kp SPACE  &kp BACKSPACE  &lt_tog 3 4  &kp INT5  &kp RIGHT_SHIFT
             >;
         };
 
@@ -55,17 +55,17 @@
 &kp ESC    &kp F2        &trans     &kp LG(R)  &trans         &mkp MCLK  &kp EQUAL        &kp UP_ARROW    &trans     &trans
 &kp LC(A)  &kp LC(S)     &trans     &kp LC(F)  &trans         &kp MINUS  &kp LEFT         &kp DOWN_ARROW  &kp RIGHT  &trans
 &kp LC(Z)  &kp LC(X)     &kp LC(C)  &kp LC(V)  &kp LG(SLASH)  &kp RBKT   &kp NON_US_HASH  &kp LBKT        &trans     &trans
-&kp GRAVE  &kp LEFT_WIN  &trans     &trans     &trans         &kp TAB    &kp DEL          &trans          &trans     &kp LG(LS(S))
+&trans     &kp LEFT_WIN  &trans     &trans     &trans         &kp TAB    &kp DEL          &trans          &trans     &kp LG(LS(S))
             >;
         };
 
         layer2 {
             label = "FUNCTION";
             bindings = <
-&trans  &trans  &trans  &trans     &trans     &trans    &trans    &trans    &trans  &trans
-&trans  &trans  &trans  &trans     &trans     &trans    &trans    &trans    &trans  &trans
-&trans  &trans  &trans  &trans     &trans     &trans    &trans    &trans    &trans  &trans
-&trans  &trans  &to 0   &mkp LCLK  &mkp RCLK  &mkp MB3  &mkp MB4  &mkp MB5  &trans  &trans
+&kp N0     &kp N1  &kp N2  &kp N3     &trans     &trans    &trans    &trans    &trans  &trans
+&kp EQUAL  &kp N4  &kp N5  &kp N6     &trans     &trans    &trans    &trans    &trans  &trans
+&trans     &kp N7  &kp N8  &kp N9     &trans     &trans    &trans    &trans    &trans  &trans
+&trans     &trans  &to 0   &mkp LCLK  &mkp RCLK  &mkp MB3  &mkp MB4  &mkp MB5  &trans  &kp LEFT_SHIFT
             >;
         };
 
