@@ -93,12 +93,11 @@
 
 &zip_temp_layer {
     excluded-positions = <
-        6
-        7
-        8
-        30
         32
         33
-        39
+        34
+        35
+        36
+        37
     >;
 };
